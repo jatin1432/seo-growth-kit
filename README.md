@@ -9,8 +9,28 @@ One free agent skill for twelve SEO jobs:
 
 ## Install
 
-- **Claude app:** zip the `skills/seo-growth-kit` folder and upload it as a skill.
-- **Claude Code and other agents:** `npx skills add jatin1432/seo-growth-kit`
+Works with Claude, Codex, Gemini CLI, Cursor and other agents that support `SKILL.md` skills.
+
+The quickest way is to run this and pick your agents (needs [Node.js](https://nodejs.org)):
+
+```bash
+npx skills add jatin1432/seo-growth-kit
+```
+
+Or name one agent:
+
+| Agent | Command |
+|---|---|
+| Claude Code | `npx skills add jatin1432/seo-growth-kit -a claude-code` |
+| Codex | `npx skills add jatin1432/seo-growth-kit -a codex` |
+| Gemini CLI | `npx skills add jatin1432/seo-growth-kit -a gemini-cli` |
+| Cursor | `npx skills add jatin1432/seo-growth-kit -a cursor` |
+
+Add `-g` to install it for all your projects instead of only the current folder.
+
+**Claude app (web or desktop):** zip the `skills/seo-growth-kit` folder and upload it as a skill.
+
+The agent needs web access to research keywords and read live pages.
 
 ## Try it
 
